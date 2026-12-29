@@ -1,0 +1,14 @@
+---
+titolo: Diagnosticare problemi di stampa 3D con l'AI
+tool: Qualsiasi
+categoria: prompt
+autore: mzemiliano05-sketch
+---
+
+Quando chiedi all'AI di diagnosticare un difetto
+di stampa 3D, allega una foto del pezzo e indica
+materiale, temperatura, velocità e altezza layer.
+
+Chiedi di ordinare le possibili cause per probabilità
+e di suggerire una prova alla volta, modificando
+un solo parametro per isolare il problema.
